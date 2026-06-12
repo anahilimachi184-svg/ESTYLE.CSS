@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Contenido Escalable-->
+    <title>HTML 5 Estilizado</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <!--Etiqueta para títulos-->
+        <h1>Estructura Básica HTML</h1>
+        <p>Uso de las etiquetas principales</p>
+        <!--Barra de navegación-->
+        <nav>
+            <a href="#formatos">Formatos de Texto</a>
+            <!--Sección 1-->
+            <a href="#listas">Listas</a>
+            <!--Sección 2-->
+            <a href="#imagenes">Imágenes</a>
+            <a href="#tablas">Tablas</a>
+            <a href="#formularios">Formularios</a>
+            <a href="#multimedia">Multimedia</a>
+        </nav>
+    </header>
+    <center>
+        <main>
+            <section id="formatos">
+                <h2>1. Formatos</h2>
+                <p>Este texto está en <b>Negrita</b></p>
+                <p>Este texto está en <i>Cursiva</i></p>
+                <p>Este texto está <u>Subrayado</u></p>
+                <p>Este texto está <mark>resaltado</mark></p>
+                <p>Este texto está <del>tachado</del></p>
+                <p>Fórmula de Agua: H<sub>2</sub>O</p>
+                <!-- Corrección de O en lugar de 0 -->
+                <p>Potencia: 10<sup>2</sup>=100</p>
+            </section>
+
+            <section id="listas">
+                <h2>2. Listas</h2>
+                <p><b>Listas ordenadas</b></p>
+                <ol type="i">
+                    <li>Carne</li>
+                    <li>Refresco</li>
+                    <li>Pan</li>
+                    <li>Leche</li>
+                    <li>Yogurt</li>
+                    <li>Verduras</li>
+                </ol>
+                <p><b>Listas desordenadas</b></p>
+                <ul type="square">
+                    <li>Gatos</li>
+                    <li>Tigres</li>
+                    <li>Leones</li>
+                </ul>
+            </section>
+
+            <section id="imagenes">
+                <h2>3. Imágenes</h2>
+                <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?q=80&w=350&auto=format&fit=crop" width="150" alt="Gato de ejemplo">
+                <!-- Fallback de imagen estético -->
+            </section>
+
+            <section id="tablas">
+                <h2>4. Tablas</h2>
+
+                <table border="1">
+                    <tr>
+                        <td>1</td>
+                        <td>1</td>
+                        <td>1</td>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>1</td>
+                        <td>1</td>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>1</td>
+                        <td>1</td>
+                    </tr>
+                </table>
+
+                <p><b>4.1 Celdas Combinadas</b></p>
+                <p><b>COLSPAN</b></p>
+                <table border="1">
+                    <tr>
+                        <td colspan="3">CELDAS COMBINADAS</td>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>1</td>
+                        <td>1</td>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>1</td>
+                        <td>1</td>
+                    </tr>
+                </table>
+
+                <p><b>ROWSPAN</b></p>
+                <table border="1">
+                    <tr>
+                        <td rowspan="3">COMBINADAS</td>
+                        <td>2</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>6</td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>9</td>
+                    </tr>
+                </table>
+            </section>
+
+            <section id="formularios">
+                <h2>5. Formularios</h2>
+                <form>
+                    <p>
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" placeholder="Escribe tu nombre aquí">
+                    </p>
+                    <p>
+                        <label for="email">Correo Electrónico</label>
+                        <input type="email" id="email" placeholder="correo@ejemplo.com">
+                    </p>
+                    <p>
+                        <label for="password">Crear Contraseña</label>
+                        <input type="password" id="password" placeholder="Mínimo 8 caracteres">
+                    </p>
+                    <p>
+                        <label for="rep-password">Repetir Contraseña</label>
+                        <input type="password" id="rep-password" placeholder="Repite tu contraseña">
+                    </p>
+                    <p>
+                        <label>Género: </label>
+                        <input type="radio" name="gen" id="masculino" value="m"><label for="masculino">Masculino</label>
+                        <input type="radio" name="gen" id="femenino" value="f"><label for="femenino">Femenino</label>
+                    </p>
+                    <p>
+                        <label>Seleccione sus metas para el aprendizaje del idioma</label><br>
+                        <input type="checkbox" id="negocios"><label for="negocios">Inglés para negocios</label><br>
+                        <input type="checkbox" id="trabajo"><label for="trabajo">Inglés para trabajo</label><br>
+                        <input type="checkbox" id="estudios"><label for="estudios">Inglés para estudios</label><br>
+                        <input type="checkbox" id="hobby"><label for="hobby">Inglés como hobby</label>
+                    </p>
+                    <p>
+                        <label for="pais">Seleccione su país</label><br>
+                        <select id="pais">
+                    <option>Bolivia</option>
+                    <option>Argentina</option>
+                    <option>Colombia</option>
+                    <option>Chile</option>
+                </select>
+                    </p>
+                    <p>
+                        <label for="mensaje">Introduzca un comentario</label><br>
+                        <textarea id="mensaje" rows="6" placeholder="Escribe tu mensaje aquí..."></textarea>
+                    </p>
+                    <p>
+                        <button type="submit">Enviar</button>
+                    </p>
+                </form>
+            </section>
+
+            <section id="multimedia">
+                <h2>6. Multimedia</h2>
+                <p><b>6.1 Video</b></p>
+                <video width="320" height="240" controls>
+            <source src="video.mp4" type="video/mp4">
+            Tu navegador no soporta reproducción de video.
+        </video>
+                <p><b>6.2 Música</b></p>
+                <audio controls>
+            <source src="audio.mp3" type="audio/mpeg">
+            Tu navegador no soporta reproducción de audio.
+        </audio>
+            </section>
+        </main>
+    </center>
+
+    <footer>
+        <p><b>HTML 5 & CSS3</b> - Práctica de Aprendizaje</p>
+        <p>ANAHI MARLENE LIMACHI RAMOS</p>
+        <span>Todos los derechos reservados &copy; 2026.</span>
+    </footer>
+
+</body>
+
+</html>   

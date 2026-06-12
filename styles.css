@@ -1,0 +1,94 @@
+body {
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        line-height: 1.6;
+        margin: 0;
+        padding: 0;
+    }
+    
+    header {
+        background-color: white;
+        text-align: center;
+        /*padding-bottom: 40px;
+    padding-top: 40px;
+    padding-left: 20px;
+    padding-right: 20px;*/
+        padding: 40px 20px;
+        border-bottom: 3px solid rgb(196, 218, 230);
+    }
+    
+    header h1 {
+        font-size: 2.5rem;
+        font-weight: 800;
+    }
+    
+    header p {
+        background-color: rgb(85, 85, 85);
+    }
+    
+    nav a {
+        margin-bottom: 10px;
+        display: inline-block;
+        color: rgb(9, 117, 249);
+        text-decoration: none;
+        background-color: rgb(246, 248, 249);
+        padding: 10px 15px;
+        border-radius: 5px;
+        border: 1px soloid rgb(180, 201, 217);
+    }
+    
+    nav a:hover {
+        /*Cambiar el color al pasar el mouse*/
+        background-color: rgb(224, 233, 237);
+    }
+    
+    section {
+        padding: 35px;
+        border: 2px solid rgb(196, 218, 230);
+        border-radius: 10px;
+        margin-bottom: 45px;
+    }
+    
+    main {
+        margin: 45px;
+        max-width: 1200px;
+    }
+    
+    section {
+        text-align: left;
+    }
+    
+    table {
+        border: 2px solid rgb(186, 235, 216);
+        border-collapse: collapse;
+        width: 100%;
+        text-align: center;
+    }
+    
+    h2 {
+        color: rgb(54, 54, 54);
+        border-bottom: 2px solidn rgb(220, 231, 233);
+    }
+    
+    input [type="text"] input [type="email"] input [type="password"] select,
+    textarea {
+        width: 100%;
+        padding: 10px 6px;
+        border: 1px solid rgb(119, 219, 1856);
+        background-color: white;
+    }
+    
+    button[type="submit"] {
+        width: 100%;
+        background-color: rgb(18, 105, 210);
+        padding: 15px;
+        color: white;
+        border: 1px solid rgb(8, 34, 100);
+        border-radius: 8px;
+    }
+    
+    footer {
+        background-color: rgba(32, 32, 32, 0.985);
+        color: white;
+        text-align: center;
+        padding: 15px;
+    }
